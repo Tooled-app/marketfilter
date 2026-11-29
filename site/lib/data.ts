@@ -50,6 +50,7 @@ export interface Story {
   id: string;
   headline: string;
   kicker: string;
+  byline?: string;
   published: string;
   tickers: string[];
   signal: string;
