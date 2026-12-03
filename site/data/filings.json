@@ -1,5 +1,20 @@
 [
   {
+    "ticker": "NVDA",
+    "title": "NVIDIA CORP",
+    "cik": "0001045810",
+    "filings": [
+      {
+        "form": "3",
+        "filed": "2026-12-02",
+        "accession": "0001197649-26-000015",
+        "primaryDoc": "xslF345X06/wk-form3_1796262602.xml",
+        "reportDate": "2026-11-22",
+        "items": ""
+      }
+    ]
+  },
+  {
     "ticker": "AAPL",
     "title": "Apple Inc.",
     "cik": "0000320193",
@@ -50,6 +65,22 @@
     "title": "Alphabet Inc.",
     "cik": "0001652044",
     "filings": [
+      {
+        "form": "4",
+        "filed": "2026-12-02",
+        "accession": "0001193125-26-485643",
+        "primaryDoc": "xslF345X06/ownership.xml",
+        "reportDate": "2026-11-30",
+        "items": ""
+      },
+      {
+        "form": "4",
+        "filed": "2026-12-02",
+        "accession": "0001193125-26-485640",
+        "primaryDoc": "xslF345X06/ownership.xml",
+        "reportDate": "2026-12-01",
+        "items": ""
+      },
       {
         "form": "144",
         "filed": "2026-12-01",
@@ -114,11 +145,34 @@
     "cik": "0001326801",
     "filings": [
       {
+        "form": "4",
+        "filed": "2026-12-02",
+        "accession": "0000950103-26-018755",
+        "primaryDoc": "xslF345X06/ownership.xml",
+        "reportDate": "2026-11-30",
+        "items": ""
+      },
+      {
         "form": "144",
         "filed": "2026-11-30",
         "accession": "0001921094-26-001260",
         "primaryDoc": "xsl144X01/primary_doc.xml",
         "reportDate": "",
+        "items": ""
+      }
+    ]
+  },
+  {
+    "ticker": "BAC",
+    "title": "BANK OF AMERICA CORP /DE/",
+    "cik": "0000070858",
+    "filings": [
+      {
+        "form": "4",
+        "filed": "2026-12-02",
+        "accession": "0000070858-26-000611",
+        "primaryDoc": "xslF345X06/form4.xml",
+        "reportDate": "2026-11-30",
         "items": ""
       }
     ]
