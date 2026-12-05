@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
-import pricesData from "../data/prices.json";
 
 const NAV = [
   { href: "/", label: "Markets" },
@@ -14,21 +13,18 @@ const NAV = [
   { href: "/news/archive", label: "Archive" },
 ];
 
-// Real quotes from data/prices.json (daily closes via Yahoo). This used to be a
-// hardcoded literal list, so the tape never actually changed.
-type Quote = { symbol: string; price: number; changePct: number | null };
-const TICKERS: Quote[] =
-  (pricesData as { universe?: Quote[] }).universe?.map((u) => ({
-    symbol: u.symbol,
-    price: u.price,
-    changePct: u.changePct,
-  })) ?? [];
+// Quotes are fetched client-side from /quotes.json rather than imported.
+// Importing them into this shared Header baked prices into all ~121 prerendered
+// pages, so every daily price change rewrote the entire 7.8 MB build and forced
+// a full re-upload - which repeatedly failed on this host's connection.
+type TapeQuote = { s: string; p: number; c: number | null };
 
 export default function Header() {
   const pathname = usePathname();
   const router = useRouter();
   const [clock, setClock] = useState("--:--:--");
   const [q, setQ] = useState("");
+  const [quotes, setQuotes] = useState<TapeQuote[]>([]);
 
   useEffect(() => {
     const t = setInterval(() => {
@@ -37,17 +33,31 @@ export default function Header() {
     return () => clearInterval(t);
   }, []);
 
+  // Fetch after paint so the prerendered HTML stays price-free.
+  useEffect(() => {
+    let cancelled = false;
+    fetch("/quotes.json")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => {
+        if (!cancelled && d && Array.isArray(d.quotes)) setQuotes(d.quotes);
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
   const submitSearch = (e: React.FormEvent) => {
     e.preventDefault();
     const term = q.trim();
     if (term) router.push(`/search?q=${encodeURIComponent(term)}`);
   };
 
-  const tape = [...TICKERS, ...TICKERS]
-    .map(({ symbol, price, changePct }) => {
-      const c = changePct ?? 0;
+  const tape = [...quotes, ...quotes]
+    .map(({ s, p, c: raw }) => {
+      const c = raw ?? 0;
       const arrow = c >= 0 ? "\u25b2" : "\u25bc";
-      return `<span>${symbol} <b>$${price.toFixed(2)}</b> <span class="${c >= 0 ? "up" : "down"}">${arrow} ${Math.abs(c).toFixed(2)}%</span></span>`;
+      return `<span>${s} <b>$${p.toFixed(2)}</b> <span class="${c >= 0 ? "up" : "down"}">${arrow} ${Math.abs(c).toFixed(2)}%</span></span>`;
     })
     .join("");
 

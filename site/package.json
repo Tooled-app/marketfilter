@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "prebuild": "node scripts/prebuild.mjs",
+    "prebuild": "node scripts/build-quotes.mjs && node scripts/prebuild.mjs",
     "dev": "npm run prebuild && next dev",
     "build": "npm run prebuild && next build",
     "start": "node scripts/serve-export.mjs",
