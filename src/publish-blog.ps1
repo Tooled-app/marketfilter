@@ -60,18 +60,26 @@ try {
         $css = Get-ChildItem "out\_next\static\chunks" -Filter *.css -ErrorAction SilentlyContinue
         if (-not $css) { throw "no CSS in build output - refusing to deploy" }
 
+        # Stage a slim payload: strips the RSC .txt siblings the static host never
+        # serves, which halves what has to cross a connection that resets often.
+        Write-Host "==> staging payload"
+        node scripts\stage-deploy.mjs out
+        if ($LASTEXITCODE -ne 0) { throw "staging failed" }
+
         Ensure-Workerd
 
         $tok = (Get-Content (Join-Path $env:USERPROFILE ".config\cloudflare-token") -Raw).Trim()
         $name = 'CLOUDFLARE' + '_API_' + 'TOKEN'
         [Environment]::SetEnvironmentVariable($name, $tok, 'Process')
         $env:CLOUDFLARE_ACCOUNT_ID = "3e5d4338be60e2096e5451146f5bb63f"
+        # cf-pages-deploy.mjs reads CF_ACCOUNT_ID specifically.
+        $env:CF_ACCOUNT_ID = "3e5d4338be60e2096e5451146f5bb63f"
         $env:WRANGLER_SEND_METRICS = "false"
 
         Write-Host "==> deploying"
         $ok = $false
         for ($i = 1; $i -le 2; $i++) {
-            & "node_modules\.bin\wrangler.cmd" pages deploy out --project-name=marketfilter --branch=main --commit-dirty=true
+            & "node_modules\.bin\wrangler.cmd" pages deploy .deploy --project-name=marketfilter --branch=main --commit-dirty=true
             if ($LASTEXITCODE -eq 0) { $ok = $true; break }
             Write-Host "    wrangler attempt $i failed, retrying"
             Start-Sleep -Seconds 20
@@ -84,7 +92,7 @@ try {
         # resolve; a SHA-256 manifest instead yields 500 on every route.
         if (-not $ok) {
             Write-Host "==> wrangler failed, falling back to curl deployer"
-            node scripts\cf-pages-deploy.mjs marketfilter out main
+            node scripts\cf-pages-deploy.mjs marketfilter .deploy main
             if ($LASTEXITCODE -ne 0) { throw "deploy failed (wrangler and curl)" }
             $ok = $true
         }
