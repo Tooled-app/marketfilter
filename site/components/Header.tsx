@@ -3,21 +3,26 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
+import pricesData from "../data/prices.json";
 
 const NAV = [
   { href: "/", label: "Markets" },
   { href: "/news", label: "News" },
+  { href: "/blog", label: "Blog" },
   { href: "/stories", label: "Stories" },
   { href: "/filings", label: "Filings" },
   { href: "/news/archive", label: "Archive" },
 ];
 
-const TICKERS: [string, number, number][] = [
-  ["NVDA", 128.4, 1.2], ["AAPL", 232.1, -0.4], ["MSFT", 415.3, 0.8],
-  ["GOOGL", 178.9, 0.2], ["AMZN", 201.5, -0.9], ["META", 512.7, 1.6],
-  ["TSLA", 244.8, -2.1], ["JPM", 214.3, 0.5], ["BAC", 41.2, 0.1],
-  ["XOM", 118.6, -0.3],
-];
+// Real quotes from data/prices.json (daily closes via Yahoo). This used to be a
+// hardcoded literal list, so the tape never actually changed.
+type Quote = { symbol: string; price: number; changePct: number | null };
+const TICKERS: Quote[] =
+  (pricesData as { universe?: Quote[] }).universe?.map((u) => ({
+    symbol: u.symbol,
+    price: u.price,
+    changePct: u.changePct,
+  })) ?? [];
 
 export default function Header() {
   const pathname = usePathname();
@@ -39,12 +44,11 @@ export default function Header() {
   };
 
   const tape = [...TICKERS, ...TICKERS]
-    .map(
-      ([s, p, c]) =>
-        `<span>${s} <b>$${p.toFixed(2)}</b> <span class="${c >= 0 ? "up" : "down"}">${
-          c >= 0 ? "▲" : "▼"
-        } ${Math.abs(c).toFixed(2)}%</span></span>`
-    )
+    .map(({ symbol, price, changePct }) => {
+      const c = changePct ?? 0;
+      const arrow = c >= 0 ? "\u25b2" : "\u25bc";
+      return `<span>${symbol} <b>$${price.toFixed(2)}</b> <span class="${c >= 0 ? "up" : "down"}">${arrow} ${Math.abs(c).toFixed(2)}%</span></span>`;
+    })
     .join("");
 
   return (

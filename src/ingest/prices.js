@@ -120,7 +120,11 @@ async function fetchSeries(symbol) {
     currency: meta.currency || 'USD',
     exchange: meta.fullExchangeName || meta.exchangeName || '',
     regularMarketPrice: meta.regularMarketPrice ?? bars[bars.length - 1].c,
-    previousClose: meta.chartPreviousClose ?? bars[bars.length - 2]?.c ?? null,
+    // Previous SESSION close, i.e. the prior bar. NOT meta.chartPreviousClose:
+    // that is the close before the chart range starts (a year back with
+    // range=1y), so using it here yields a 12-month return mislabelled as a
+    // one-day change.
+    previousClose: bars.length >= 2 ? bars[bars.length - 2].c : meta.chartPreviousClose ?? null,
     bars,
   };
 }
@@ -252,6 +256,30 @@ async function main() {
   if (!universe.length) {
     console.error('No symbols fetched - refusing to overwrite prices.json');
     process.exit(1);
+  }
+
+  // ---- merge guard ----
+  // This host drops concurrent fetches at random (10 of 20 failed in one run,
+  // all 20 succeeded seconds later). A partial run must never shrink the file:
+  // carry forward the previous entry for any symbol that failed, marked stale so
+  // the site can show its real age rather than silently serving old numbers as
+  // fresh.
+  let carried = 0;
+  if (failed.length) {
+    let prev = null;
+    try {
+      prev = JSON.parse(fs.readFileSync(OUT_FILE, 'utf8'));
+    } catch {
+      prev = null;
+    }
+    if (prev && prev.bySymbol) {
+      for (const f of failed) {
+        const old = prev.bySymbol[f.symbol];
+        if (!old) continue;
+        universe.push({ ...old, stale: true });
+        carried++;
+      }
+    }
   }
 
   // Ranked by momentum score, then by 1-month relative strength.

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getNews, getNewsMeta, getFilings, getTickerCount, getStories, SOURCE_NAMES, formatFilingDate, formatNewsDate } from "@/lib/data";
+import pricesData from "../data/prices.json";
 
 export const metadata: Metadata = {
   title: "Market Intelligence Feed",
@@ -9,22 +10,24 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
-const MARKET_TICKERS: [string, string, number, number][] = [
-  ["NVDA", "NVIDIA Corp", 128.4, 1.2], ["AAPL", "Apple Inc", 232.1, -0.4],
-  ["MSFT", "Microsoft", 415.3, 0.8], ["GOOGL", "Alphabet", 178.9, 0.2],
-  ["AMZN", "Amazon", 201.5, -0.9], ["META", "Meta", 512.7, 1.6],
-  ["TSLA", "Tesla", 244.8, -2.1], ["JPM", "JPMorgan", 214.3, 0.5],
-];
-
-function sparkPoints(c: number): string {
-  let v = 14;
-  const pts: string[] = [];
-  for (let i = 0; i <= 10; i++) {
-    v += (Math.random() - 0.5) * (c >= 0 ? 6 : 8);
-    pts.push(`${i * 10},${Math.max(2, Math.min(26, v))}`);
-  }
-  return pts.join(" ");
-}
+// Real quotes and real sparklines from data/prices.json. Previously these were
+// hardcoded literals plus a Math.random() walk, so the homepage displayed
+// invented prices and drew a different chart on every page load.
+type Quote = {
+  symbol: string;
+  name: string;
+  price: number;
+  changePct: number | null;
+  spark: string;
+};
+const MARKET_TICKERS: Quote[] =
+  (pricesData as { universe?: Quote[] }).universe?.slice(0, 8).map((u) => ({
+    symbol: u.symbol,
+    name: u.name,
+    price: u.price,
+    changePct: u.changePct,
+    spark: u.spark,
+  })) ?? [];
 
 function timeAgo(iso: string): string {
   const t = new Date(iso).getTime();
@@ -162,23 +165,26 @@ export default async function Home() {
 
       {/* markets */}
       <section className="markets my-8">
-        {MARKET_TICKERS.map(([s, name, p, c]) => (
-          <div key={s} className="mkt">
-            <div className="sym">{s} · {name}</div>
-            <div className="price">${p.toFixed(2)}</div>
+        {MARKET_TICKERS.map(({ symbol, name, price, changePct, spark }) => {
+          const c = changePct ?? 0;
+          return (
+          <div key={symbol} className="mkt">
+            <div className="sym">{symbol} · {name}</div>
+            <div className="price">${price.toFixed(2)}</div>
             <div className={`chg ${c >= 0 ? "up" : "down"}`}>
               {c >= 0 ? "+" : ""}{c.toFixed(2)}%
             </div>
             <svg className="block mt-2.5 w-full h-7" viewBox="0 0 100 28" preserveAspectRatio="none">
               <polyline
-                points={sparkPoints(c)}
+                points={spark}
                 fill="none"
                 stroke={c >= 0 ? "#3ddc84" : "#ff5c5c"}
                 strokeWidth="1.5"
               />
             </svg>
           </div>
-        ))}
+          );
+        })}
       </section>
 
       {/* news section */}
