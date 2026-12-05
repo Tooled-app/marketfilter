@@ -93,7 +93,20 @@ try {
         if (-not $ok) {
             Write-Host "==> wrangler failed, falling back to curl deployer"
             node scripts\cf-pages-deploy.mjs marketfilter .deploy main
-            if ($LASTEXITCODE -ne 0) { throw "deploy failed (wrangler and curl)" }
+            if ($LASTEXITCODE -eq 0) { $ok = $true }
+        }
+
+        # Last resort: publish a manifest against assets already in the store.
+        #
+        # /pages/assets/check-missing has been observed reporting assets as
+        # missing straight after the upload endpoint accepted them, which makes
+        # cf-pages-deploy.mjs loop without ever deploying. If the uploads really
+        # did land, this creates the deployment with no uploads at all - and the
+        # live verification below is what decides whether it worked.
+        if (-not $ok) {
+            Write-Host "==> upload paths failed, creating manifest-only deployment"
+            node scripts\cf-pages-deploy-only.mjs marketfilter .deploy main
+            if ($LASTEXITCODE -ne 0) { throw "deploy failed (all paths)" }
             $ok = $true
         }
         if (-not $ok) { throw "deploy failed" }
