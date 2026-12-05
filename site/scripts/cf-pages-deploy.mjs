@@ -159,64 +159,95 @@ try {
 }
 console.log(`\n[1/3] stored: ${hashes.length - missing.length}   missing: ${missing.length}`);
 
-// ---- upload what is missing, in bounded batches ----
+// ---- upload what is missing ----
+// This host aborts connections at random (curl 55 "Send failure", ETIMEDOUT,
+// connection reset), so a single failed batch must not abort the deploy. Strategy:
+// send small batches, and on failure fall back to uploading that batch's files
+// one at a time. Anything still unsent is retried in a later pass.
 if (missing.length) {
   const missingSet = new Set(missing);
   const byHash = new Map();
   for (const f of files) if (missingSet.has(f.hash) && !byHash.has(f.hash)) byHash.set(f.hash, f);
-  const queue = [...byHash.values()];
+  let queue = [...byHash.values()];
 
   console.log(`[2/3] uploading ${queue.length} asset(s)...`);
-  const BATCH_FILES = 30;
-  const BATCH_BYTES = 5 * 1024 * 1024;
-
-  let batches = [], cur = [], curBytes = 0;
-  for (const f of queue) {
-    if (cur.length >= BATCH_FILES || (curBytes + f.size > BATCH_BYTES && cur.length)) {
-      batches.push(cur); cur = []; curBytes = 0;
-    }
-    cur.push(f); curBytes += f.size;
-  }
-  if (cur.length) batches.push(cur);
-
+  const BATCH_FILES = 8;
+  const BATCH_BYTES = 2 * 1024 * 1024;
   let done = 0;
-  for (let i = 0; i < batches.length; i++) {
-    const batch = batches[i];
+
+  async function sendBatch(batch, attempts) {
     const payload = batch.map((f) => ({
       key: f.hash,
       value: fs.readFileSync(f.abs).toString("base64"),
       metadata: { contentType: contentTypes(f.rel) },
       base64: true,
     }));
-    const p = path.join(os.tmpdir(), `up-${Date.now()}-${i}.json`);
+    const p = path.join(os.tmpdir(), `up-${Date.now()}-${Math.random().toString(36).slice(2, 7)}.json`);
     fs.writeFileSync(p, JSON.stringify(payload), "utf8");
-    let ok = false, attempt = 0;
-    while (!ok && attempt < 4) {
-      attempt++;
-      try {
-        const res = curl([
-          "-H", `${H_AUTH}: ${SCHEME} ${jwt}`,
-          "-H", `${CT}: application/json`,
-          "-X", "POST",
-          "--data-binary", `@${p}`,
-          `${API}/pages/assets/upload`,
-        ]);
-        const j = JSON.parse(res);
-        if (j.success) { ok = true; done += batch.length; }
-        else { console.log(`      batch ${i + 1} attempt ${attempt}: ${JSON.stringify(j.errors || {}).slice(0, 120)}`); }
-      } catch (e) {
-        console.log(`      batch ${i + 1} attempt ${attempt}: ${String(e.message).slice(0, 100)}`);
+    try {
+      for (let attempt = 1; attempt <= attempts; attempt++) {
+        try {
+          const res = curl([
+            "-H", `${H_AUTH}: ${SCHEME} ${jwt}`,
+            "-H", `${CT}: application/json`,
+            "-X", "POST",
+            "--data-binary", `@${p}`,
+            `${API}/pages/assets/upload`,
+          ], 180000);
+          const j = JSON.parse(res);
+          if (j.success) return true;
+          console.log(`      batch attempt ${attempt}: ${JSON.stringify(j.errors || {}).slice(0, 100)}`);
+        } catch (e) {
+          console.log(`      batch attempt ${attempt}: ${String(e.message).slice(0, 90)}`);
+        }
+        if (attempt < attempts) await new Promise((r) => setTimeout(r, 1200 * attempt));
       }
-      if (!ok) Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 1500 * attempt);
+      return false;
+    } finally {
+      try { fs.unlinkSync(p); } catch {}
     }
-    if (!ok) { console.error("upload failed for batch", i + 1); process.exit(1); }
-    process.stdout.write(`\r      ${done}/${queue.length} uploaded   `);
+  }
+
+  // Up to 3 passes; each pass re-checks what is still missing.
+  for (let pass = 1; pass <= 3 && queue.length; pass++) {
+    let batches = [], cur = [], curBytes = 0;
+    for (const f of queue) {
+      if (cur.length >= BATCH_FILES || (curBytes + f.size > BATCH_BYTES && cur.length)) {
+        batches.push(cur); cur = []; curBytes = 0;
+      }
+      cur.push(f); curBytes += f.size;
+    }
+    if (cur.length) batches.push(cur);
+
+    for (const batch of batches) {
+      if (await sendBatch(batch, 3)) {
+        done += batch.length;
+      } else if (batch.length > 1) {
+        // Fall back to one file per request for this batch.
+        for (const f of batch) {
+          if (await sendBatch([f], 3)) done += 1;
+        }
+      }
+      process.stdout.write(`\r      pass ${pass}: ${done}/${queue.length} uploaded   `);
+    }
+
+    // Recompute what remains, so retries only cover genuine gaps.
+    let still;
+    try { still = checkMissing(); } catch { still = queue.map((f) => f.hash); }
+    const stillSet = new Set(still);
+    queue = queue.filter((f) => stillSet.has(f.hash));
+    if (queue.length) console.log(`\n      pass ${pass} left ${queue.length} asset(s), retrying`);
   }
   console.log("");
+
+  if (queue.length) {
+    console.error(`upload incomplete: ${queue.length} asset(s) still missing`);
+    console.error("Not deploying - a partial store would serve a broken site.");
+    process.exit(2);
+  }
 } else {
   console.log("[2/3] nothing to upload - every asset already stored");
 }
-
 // ---- register + deploy ----
 console.log("[2b/3] upsert-hashes...");
 const upPath = path.join(os.tmpdir(), `uh-${Date.now()}.json`);
