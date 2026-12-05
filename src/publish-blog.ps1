@@ -22,7 +22,9 @@ $site_url = "https://marketfilter.biz"
 # error. Check up front and install it if missing.
 function Ensure-Workerd {
     $pkgDir = Join-Path $site "node_modules\@cloudflare\workerd-windows-64"
-    if (Test-Path (Join-Path $pkgDir "workerd.exe")) { return }
+    # The executable ships inside the package's bin/ directory, not at its root.
+    $exe = Join-Path $pkgDir "bin\workerd.exe"
+    if (Test-Path $exe) { return }
     Write-Host "==> workerd binary missing, installing"
     Push-Location $site
     try {
@@ -30,8 +32,8 @@ function Ensure-Workerd {
         npm install --no-save "@cloudflare/workerd-windows-64@$ver" 2>&1 | Out-Null
     }
     finally { Pop-Location }
-    if (-not (Test-Path (Join-Path $pkgDir "workerd.exe"))) {
-        throw "workerd binary still missing - cannot deploy"
+    if (-not (Test-Path $exe)) {
+        throw "workerd binary still missing at $exe - cannot deploy"
     }
 }
 
