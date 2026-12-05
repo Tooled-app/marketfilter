@@ -70,13 +70,25 @@ try {
 
         Write-Host "==> deploying"
         $ok = $false
-        for ($i = 1; $i -le 3; $i++) {
+        for ($i = 1; $i -le 2; $i++) {
             & "node_modules\.bin\wrangler.cmd" pages deploy out --project-name=marketfilter --branch=main --commit-dirty=true
             if ($LASTEXITCODE -eq 0) { $ok = $true; break }
-            Write-Host "    attempt $i failed, retrying"
+            Write-Host "    wrangler attempt $i failed, retrying"
             Start-Sleep -Seconds 20
         }
-        if (-not $ok) { throw "deploy failed after 3 attempts" }
+
+        # Fall back to the curl deployer. wrangler's Node fetch fails
+        # intermittently on this host ('fetch failed', undici) while curl
+        # reaches api.cloudflare.com in under a second every time. The fallback
+        # uses the wrangler-compatible BLAKE3 asset hash, so the manifest keys
+        # resolve; a SHA-256 manifest instead yields 500 on every route.
+        if (-not $ok) {
+            Write-Host "==> wrangler failed, falling back to curl deployer"
+            node scripts\cf-pages-deploy.mjs marketfilter out main
+            if ($LASTEXITCODE -ne 0) { throw "deploy failed (wrangler and curl)" }
+            $ok = $true
+        }
+        if (-not $ok) { throw "deploy failed" }
     }
     finally { Pop-Location }
 
@@ -84,12 +96,13 @@ try {
     Write-Host "==> verifying live"
     $slug = (Get-Content (Join-Path $site "data\blog.json") -Raw | ConvertFrom-Json).posts[0].slug
     $postUrl = "$site_url/blog/$slug"
-    $home = & curl.exe -s -m 30 -o NUL -w "%{http_code}" $site_url 2>$null
-    $post = & curl.exe -s -m 30 -o NUL -w "%{http_code}" $postUrl 2>$null
-    $csr = & curl.exe -s -m 30 -o NUL -w "%{http_code}|%{content_type}" "$site_url/_next/static/chunks" 2>$null
+    # NB: $home is a read-only automatic variable in PowerShell - assigning to it
+    # throws and killed the whole run after a successful deploy. Use $homeCode.
+    $homeCode = & curl.exe -s -m 30 -o NUL -w "%{http_code}" $site_url 2>$null
+    $postCode = & curl.exe -s -m 30 -o NUL -w "%{http_code}" $postUrl 2>$null
 
-    Write-Host "    home=$home  post=$post  ($postUrl)"
-    if ($home -ne "200" -or $post -ne "200") {
+    Write-Host "    home=$homeCode  post=$postCode  ($postUrl)"
+    if ($homeCode -ne "200" -or $postCode -ne "200") {
         Write-Host "VERIFY FAILED: site or post not returning 200"
         exit 2
     }
