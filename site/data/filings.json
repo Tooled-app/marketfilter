@@ -5,6 +5,30 @@
     "cik": "0001045810",
     "filings": [
       {
+        "form": "4",
+        "filed": "2026-12-09",
+        "accession": "0001818224-26-000008",
+        "primaryDoc": "xslF345X06/wk-form4_1796852890.xml",
+        "reportDate": "2026-12-07",
+        "items": ""
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-12-09",
+        "accession": "0001045810-26-000101",
+        "primaryDoc": "nvda-20261025.htm",
+        "reportDate": "2026-10-25",
+        "items": ""
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-12-09",
+        "accession": "0001045810-26-000100",
+        "primaryDoc": "nvda-20261207.htm",
+        "reportDate": "2026-12-07",
+        "items": "5.02"
+      },
+      {
         "form": "144",
         "filed": "2026-12-07",
         "accession": "0001921094-26-001293",
@@ -23,25 +47,18 @@
     ]
   },
   {
-    "ticker": "AAPL",
-    "title": "Apple Inc.",
-    "cik": "0000320193",
-    "filings": [
-      {
-        "form": "4",
-        "filed": "2026-12-03",
-        "accession": "0001140361-26-046868",
-        "primaryDoc": "xslF345X06/form4.xml",
-        "reportDate": "2026-12-01",
-        "items": ""
-      }
-    ]
-  },
-  {
     "ticker": "MSFT",
     "title": "MICROSOFT CORP",
     "cik": "0000789019",
     "filings": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-09",
+        "accession": "0001193125-26-492053",
+        "primaryDoc": "d189247d8k.htm",
+        "reportDate": "2026-12-08",
+        "items": "5.07"
+      },
       {
         "form": "4",
         "filed": "2026-12-08",
@@ -152,14 +169,6 @@
         "primaryDoc": "tm2631152d1_8k.htm",
         "reportDate": "2026-12-01",
         "items": "8.01,9.01"
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-03",
-        "accession": "0001018724-26-000060",
-        "primaryDoc": "xslF345X06/wk-form4_1796333012.xml",
-        "reportDate": "2026-12-01",
-        "items": ""
       }
     ]
   },
@@ -168,6 +177,14 @@
     "title": "Meta Platforms, Inc.",
     "cik": "0001326801",
     "filings": [
+      {
+        "form": "4",
+        "filed": "2026-12-09",
+        "accession": "0000950103-26-019066",
+        "primaryDoc": "xslF345X06/ownership.xml",
+        "reportDate": "2026-12-07",
+        "items": ""
+      },
       {
         "form": "8-K",
         "filed": "2026-12-08",
@@ -259,14 +276,6 @@
         "accession": "0000070858-26-000624",
         "primaryDoc": "xslF345X06/primary_doc.xml",
         "reportDate": "2026-07-12",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-03",
-        "accession": "0000070858-26-000612",
-        "primaryDoc": "xslF345X06/primary_doc.xml",
-        "reportDate": "2026-12-01",
         "items": ""
       }
     ]

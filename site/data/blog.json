@@ -1,7 +1,223 @@
 {
-  "generatedAt": "2026-12-08T11:41:21.699Z",
-  "count": 2,
+  "generatedAt": "2026-12-09T11:00:17.941Z",
+  "count": 3,
   "posts": [
+    {
+      "slug": "momentum-picks-2026-12-08",
+      "date": "2026-12-08",
+      "title": "Momentum Picks: AAPL, AMZN, PLTR, META, XOM",
+      "kicker": "Daily Screen",
+      "summary": "Five names the momentum screen surfaced for Tuesday, 8 December 2026: AAPL, AMZN, PLTR, META, XOM. Ranked by trend structure, relative strength and volume.",
+      "symbols": [
+        "AAPL",
+        "AMZN",
+        "PLTR",
+        "META",
+        "XOM"
+      ],
+      "sections": [
+        {
+          "rank": 1,
+          "symbol": "AAPL",
+          "name": "Apple Inc",
+          "exchange": "NasdaqGS",
+          "price": 354.05,
+          "previousClose": 349.46,
+          "changePct": 1.31,
+          "score": 68,
+          "signals": [
+            "above 20-day average",
+            "above 50-day average",
+            "above 200-day average",
+            "20-day above 50-day",
+            "50-day above 200-day",
+            "within 3% of its 52-week high"
+          ],
+          "spark": "0.0,17.06 5.3,6.37 10.5,7.50 15.8,5.41 21.1,10.65 26.3,11.96 31.6,11.15 36.8,16.01 42.1,26.00 47.4,16.21 52.6,8.71 57.9,6.45 63.2,2.00 68.4,8.82 73.7,13.04 78.9,13.40 84.2,19.56 89.5,21.03 94.7,15.64 100.0,8.74",
+          "sma20": 351.69,
+          "sma50": 345.18,
+          "sma200": 307.89,
+          "high52": 358.54,
+          "low52": 246.63,
+          "ret1m": 0.96,
+          "ret3m": 8.41,
+          "ret6m": 21.42,
+          "ret12m": 27.73,
+          "avgVol20": 41196955,
+          "commentary": "It is trading above all three of its main moving averages (20-day, 50-day, 200-day), which is the textbook trend structure momentum screens look for. Over the past month it is up 1.0% and over three months up 8.4%. At $354.05 it is within 1.3% of its 52-week high of $358.54 - leadership tends to stay near highs. Average volume over 20 sessions is about 41.2m shares.",
+          "news": [],
+          "filings": [
+            {
+              "form": "4",
+              "filed": "2026-12-03",
+              "items": ""
+            }
+          ],
+          "stories": []
+        },
+        {
+          "rank": 2,
+          "symbol": "AMZN",
+          "name": "Amazon",
+          "exchange": "NasdaqGS",
+          "price": 259.43,
+          "previousClose": 255.26,
+          "changePct": 1.63,
+          "score": 62,
+          "signals": [
+            "above 20-day average",
+            "above 50-day average",
+            "above 200-day average",
+            "20-day above 50-day",
+            "50-day above 200-day"
+          ],
+          "spark": "0.0,2.00 5.3,6.27 10.5,5.11 15.8,5.82 21.1,13.91 26.3,13.78 31.6,4.84 36.8,14.25 42.1,23.83 47.4,16.05 52.6,18.87 57.9,26.00 63.2,17.20 68.4,13.01 73.7,9.62 78.9,9.62 84.2,12.97 89.5,16.84 94.7,16.17 100.0,12.38",
+          "sma20": 258.83,
+          "sma50": 256.18,
+          "sma200": 247.97,
+          "high52": 284.02,
+          "low52": 198.79,
+          "ret1m": -2.81,
+          "ret3m": 2.99,
+          "ret6m": 9,
+          "ret12m": 13.83,
+          "avgVol20": 43399360,
+          "commentary": "It is trading above all three of its main moving averages (20-day, 50-day, 200-day), which is the textbook trend structure momentum screens look for. Over the past month it is down 2.8% and over three months up 3.0%. It is 8.7% off its 52-week high of $284.02. Average volume over 20 sessions is about 43.4m shares.",
+          "news": [],
+          "filings": [
+            {
+              "form": "8-K",
+              "filed": "2026-12-04",
+              "items": "8.01,9.01"
+            },
+            {
+              "form": "4",
+              "filed": "2026-12-03",
+              "items": ""
+            }
+          ],
+          "stories": [
+            {
+              "headline": "The Selloff Was Never About Demand: What Thursday Actually Priced In",
+              "id": "ai-capex-selloff-thursday-november-2026"
+            },
+            {
+              "headline": "Amazon Quietly Put an Ex-Mandiant CEO on Its Board — and His Initial Filing Shows Zero Shares",
+              "id": "amazon-adds-cyber-heavyweight-mandia"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "symbol": "PLTR",
+          "name": "Palantir",
+          "exchange": "NasdaqGS",
+          "price": 184.42,
+          "previousClose": 177.56,
+          "changePct": 3.86,
+          "score": 60,
+          "signals": [
+            "above 20-day average",
+            "above 50-day average",
+            "above 200-day average",
+            "50-day above 200-day",
+            "up 9.0% over a month"
+          ],
+          "spark": "0.0,11.15 5.3,9.05 10.5,9.53 15.8,11.63 21.1,16.09 26.3,18.34 31.6,18.27 36.8,20.02 42.1,26.00 47.4,16.69 52.6,15.63 57.9,14.21 63.2,9.18 68.4,11.40 73.7,4.27 78.9,2.34 84.2,3.55 89.5,5.81 94.7,6.02 100.0,2.00",
+          "sma20": 168.12,
+          "sma50": 181.4,
+          "sma200": 156.1,
+          "high52": 209.05,
+          "low52": 107.27,
+          "ret1m": 9,
+          "ret3m": 11.19,
+          "ret6m": 41.63,
+          "ret12m": 1.42,
+          "avgVol20": 19881265,
+          "commentary": "It is trading above all three of its main moving averages (20-day, 50-day, 200-day), which is the textbook trend structure momentum screens look for. Over the past month it is up 9.0% and over three months up 11.2%. It is 11.8% off its 52-week high of $209.05. Average volume over 20 sessions is about 19.9m shares.",
+          "news": [],
+          "filings": [],
+          "stories": []
+        },
+        {
+          "rank": 4,
+          "symbol": "META",
+          "name": "Meta Platforms",
+          "exchange": "NasdaqGS",
+          "price": 660.62,
+          "previousClose": 650.6,
+          "changePct": 1.54,
+          "score": 60,
+          "signals": [
+            "above 20-day average",
+            "above 50-day average",
+            "above 200-day average",
+            "50-day above 200-day",
+            "up 3.0% over a month"
+          ],
+          "spark": "0.0,6.63 5.3,9.66 10.5,10.90 15.8,6.55 21.1,10.23 26.3,12.04 31.6,12.64 36.8,17.49 42.1,26.00 47.4,17.16 52.6,19.03 57.9,14.20 63.2,9.62 68.4,8.53 73.7,5.04 78.9,5.44 84.2,9.96 89.5,10.40 94.7,4.41 100.0,2.00",
+          "sma20": 623.63,
+          "sma50": 658.54,
+          "sma200": 627.24,
+          "high52": 777.59,
+          "low52": 525.72,
+          "ret1m": 3,
+          "ret3m": 2.52,
+          "ret6m": 15.7,
+          "ret12m": 0.56,
+          "avgVol20": 14720720,
+          "commentary": "It is trading above all three of its main moving averages (20-day, 50-day, 200-day), which is the textbook trend structure momentum screens look for. Over the past month it is up 3.0% and over three months up 2.5%. It is 15.0% off its 52-week high of $777.59. Average volume over 20 sessions is about 14.7m shares.",
+          "news": [],
+          "filings": [
+            {
+              "form": "8-K",
+              "filed": "2026-12-08",
+              "items": "5.02"
+            },
+            {
+              "form": "144",
+              "filed": "2026-12-07",
+              "items": ""
+            }
+          ],
+          "stories": []
+        },
+        {
+          "rank": 5,
+          "symbol": "XOM",
+          "name": "Exxon Mobil",
+          "exchange": "NYSE",
+          "price": 162.74,
+          "previousClose": 162.15,
+          "changePct": 0.36,
+          "score": 38,
+          "signals": [
+            "above 20-day average",
+            "above 200-day average",
+            "50-day above 200-day"
+          ],
+          "spark": "0.0,12.73 5.3,8.80 10.5,3.42 15.8,2.00 21.1,8.52 26.3,7.93 31.6,19.55 36.8,22.44 42.1,20.58 47.4,26.00 52.6,23.67 57.9,23.93 63.2,20.25 68.4,17.94 73.7,16.87 78.9,15.20 84.2,18.16 89.5,16.53 94.7,16.80 100.0,15.76",
+          "sma20": 162.69,
+          "sma50": 168.95,
+          "sma200": 157.43,
+          "high52": 187.25,
+          "low52": 114.68,
+          "ret1m": -1.21,
+          "ret3m": -1.51,
+          "ret6m": 8.05,
+          "ret12m": 37.62,
+          "avgVol20": 13584680,
+          "commentary": "It sits above its 20-day and 200-day averages but not the full set, so the trend is intact rather than established. Over the past month it is down 1.2% and over three months down 1.5%. It is 13.1% off its 52-week high of $187.25. Average volume over 20 sessions is about 13.6m shares.",
+          "news": [],
+          "filings": [],
+          "stories": []
+        }
+      ],
+      "intro": "Of the 20 names this screen tracks, 11 closed higher and 8 lower. MSFT was the strongest at +3.99%, SMCI the weakest at -3.21%. The five below are what the screen surfaced, ranked by momentum score - a mechanical composite of trend position, relative strength, volume confirmation and proximity to the 52-week high.",
+      "method": "Scores are a 0-100 composite: 12 points above the 20-day average, 16 above the 50-day, 18 above the 200-day, 8 for the 20-day sitting above the 50-day and 8 for the 50-day above the 200-day, up to 10 for one-month relative strength, 8 for three-month, 6 for volume 1.5x its 20-day average, and 6 for trading within 3% of the 52-week high. Prices and averages are daily closes from Yahoo Finance.",
+      "disclaimer": "This is a demonstration of how the screen scores momentum using public price data. It is not investment advice, not a recommendation to buy or sell any security, and takes no account of your circumstances. Past performance does not predict future returns.",
+      "generatedAt": "2026-12-09T11:00:17.746Z"
+    },
     {
       "slug": "momentum-picks-2026-12-07",
       "date": "2026-12-07",
