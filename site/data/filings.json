@@ -5,6 +5,54 @@
     "cik": "0001045810",
     "filings": [
       {
+        "form": "144",
+        "filed": "2026-12-10",
+        "accession": "0001958244-26-000786",
+        "primaryDoc": "xsl144X01/primary_doc.xml",
+        "reportDate": "",
+        "items": ""
+      },
+      {
+        "form": "4",
+        "filed": "2026-12-10",
+        "accession": "0001243821-26-000009",
+        "primaryDoc": "xslF345X06/wk-form4_1796940724.xml",
+        "reportDate": "2026-12-08",
+        "items": ""
+      },
+      {
+        "form": "4",
+        "filed": "2026-12-10",
+        "accession": "0001696841-26-000018",
+        "primaryDoc": "xslF345X06/wk-form4_1796940679.xml",
+        "reportDate": "2026-12-08",
+        "items": ""
+      },
+      {
+        "form": "4",
+        "filed": "2026-12-10",
+        "accession": "0001283854-26-000012",
+        "primaryDoc": "xslF345X06/wk-form4_1796940636.xml",
+        "reportDate": "2026-12-08",
+        "items": ""
+      },
+      {
+        "form": "4",
+        "filed": "2026-12-10",
+        "accession": "0002152188-26-000009",
+        "primaryDoc": "xslF345X06/wk-form4_1796940574.xml",
+        "reportDate": "2026-12-08",
+        "items": ""
+      },
+      {
+        "form": "4",
+        "filed": "2026-12-10",
+        "accession": "0001588670-26-000016",
+        "primaryDoc": "xslF345X06/wk-form4_1796940517.xml",
+        "reportDate": "2026-12-08",
+        "items": ""
+      },
+      {
         "form": "4",
         "filed": "2026-12-09",
         "accession": "0001818224-26-000008",
@@ -35,13 +83,20 @@
         "primaryDoc": "xsl144X01/primary_doc.xml",
         "reportDate": "",
         "items": ""
-      },
+      }
+    ]
+  },
+  {
+    "ticker": "AAPL",
+    "title": "Apple Inc.",
+    "cik": "0000320193",
+    "filings": [
       {
         "form": "4",
-        "filed": "2026-12-04",
-        "accession": "0001197647-26-000015",
-        "primaryDoc": "xslF345X06/wk-form4_1796419973.xml",
-        "reportDate": "2026-12-02",
+        "filed": "2026-12-10",
+        "accession": "0001140361-26-047716",
+        "primaryDoc": "xslF345X06/form4.xml",
+        "reportDate": "2026-12-08",
         "items": ""
       }
     ]
@@ -158,21 +213,6 @@
     ]
   },
   {
-    "ticker": "AMZN",
-    "title": "AMAZON COM INC",
-    "cik": "0001018724",
-    "filings": [
-      {
-        "form": "8-K",
-        "filed": "2026-12-04",
-        "accession": "0001104659-26-134848",
-        "primaryDoc": "tm2631152d1_8k.htm",
-        "reportDate": "2026-12-01",
-        "items": "8.01,9.01"
-      }
-    ]
-  },
-  {
     "ticker": "META",
     "title": "Meta Platforms, Inc.",
     "cik": "0001326801",
@@ -231,14 +271,6 @@
         "primaryDoc": "tsla-20261207.htm",
         "reportDate": "2026-12-07",
         "items": "8.01"
-      },
-      {
-        "form": "8-K",
-        "filed": "2026-12-04",
-        "accession": "0001628280-26-077324",
-        "primaryDoc": "tsla-20261203.htm",
-        "reportDate": "2026-12-03",
-        "items": "5.07"
       }
     ]
   },
