@@ -5,6 +5,14 @@
     "cik": "0001045810",
     "filings": [
       {
+        "form": "4",
+        "filed": "2026-12-16",
+        "accession": "0001696841-26-000022",
+        "primaryDoc": "xslF345X06/wk-form4_1797458686.xml",
+        "reportDate": "2026-12-14",
+        "items": ""
+      },
+      {
         "form": "144",
         "filed": "2026-12-14",
         "accession": "0001921094-26-001326",
@@ -50,69 +58,6 @@
         "accession": "0001696841-26-000020",
         "primaryDoc": "xslF345X06/wk-form4_1797026527.xml",
         "reportDate": "2026-12-09",
-        "items": ""
-      },
-      {
-        "form": "144",
-        "filed": "2026-12-10",
-        "accession": "0001958244-26-000786",
-        "primaryDoc": "xsl144X01/primary_doc.xml",
-        "reportDate": "",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-10",
-        "accession": "0001243821-26-000009",
-        "primaryDoc": "xslF345X06/wk-form4_1796940724.xml",
-        "reportDate": "2026-12-08",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-10",
-        "accession": "0001696841-26-000018",
-        "primaryDoc": "xslF345X06/wk-form4_1796940679.xml",
-        "reportDate": "2026-12-08",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-10",
-        "accession": "0001283854-26-000012",
-        "primaryDoc": "xslF345X06/wk-form4_1796940636.xml",
-        "reportDate": "2026-12-08",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-10",
-        "accession": "0002152188-26-000009",
-        "primaryDoc": "xslF345X06/wk-form4_1796940574.xml",
-        "reportDate": "2026-12-08",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-10",
-        "accession": "0001588670-26-000016",
-        "primaryDoc": "xslF345X06/wk-form4_1796940517.xml",
-        "reportDate": "2026-12-08",
-        "items": ""
-      }
-    ]
-  },
-  {
-    "ticker": "AAPL",
-    "title": "Apple Inc.",
-    "cik": "0000320193",
-    "filings": [
-      {
-        "form": "4",
-        "filed": "2026-12-10",
-        "accession": "0001140361-26-047716",
-        "primaryDoc": "xslF345X06/form4.xml",
-        "reportDate": "2026-12-08",
         "items": ""
       }
     ]
@@ -237,10 +182,113 @@
     ]
   },
   {
+    "ticker": "GOOGL",
+    "title": "Alphabet Inc.",
+    "cik": "0001652044",
+    "filings": [
+      {
+        "form": "4",
+        "filed": "2026-12-16",
+        "accession": "0001193125-26-500203",
+        "primaryDoc": "xslF345X06/ownership.xml",
+        "reportDate": "2026-12-14",
+        "items": ""
+      },
+      {
+        "form": "4",
+        "filed": "2026-12-16",
+        "accession": "0001193125-26-500189",
+        "primaryDoc": "xslF345X06/ownership.xml",
+        "reportDate": "2026-12-14",
+        "items": ""
+      },
+      {
+        "form": "4",
+        "filed": "2026-12-16",
+        "accession": "0001193125-26-500186",
+        "primaryDoc": "xslF345X06/ownership.xml",
+        "reportDate": "2026-12-14",
+        "items": ""
+      },
+      {
+        "form": "4",
+        "filed": "2026-12-16",
+        "accession": "0001193125-26-500169",
+        "primaryDoc": "xslF345X06/ownership.xml",
+        "reportDate": "2026-12-14",
+        "items": ""
+      },
+      {
+        "form": "4",
+        "filed": "2026-12-16",
+        "accession": "0001193125-26-500129",
+        "primaryDoc": "xslF345X06/ownership.xml",
+        "reportDate": "2026-12-14",
+        "items": ""
+      },
+      {
+        "form": "4",
+        "filed": "2026-12-16",
+        "accession": "0001193125-26-500080",
+        "primaryDoc": "xslF345X06/ownership.xml",
+        "reportDate": "2026-12-14",
+        "items": ""
+      },
+      {
+        "form": "4",
+        "filed": "2026-12-16",
+        "accession": "0001193125-26-499990",
+        "primaryDoc": "xslF345X06/ownership.xml",
+        "reportDate": "2026-12-14",
+        "items": ""
+      },
+      {
+        "form": "4",
+        "filed": "2026-12-16",
+        "accession": "0001193125-26-499949",
+        "primaryDoc": "xslF345X06/ownership.xml",
+        "reportDate": "2026-12-14",
+        "items": ""
+      },
+      {
+        "form": "4",
+        "filed": "2026-12-16",
+        "accession": "0001193125-26-499948",
+        "primaryDoc": "xslF345X06/ownership.xml",
+        "reportDate": "2026-12-14",
+        "items": ""
+      },
+      {
+        "form": "4",
+        "filed": "2026-12-16",
+        "accession": "0001193125-26-499947",
+        "primaryDoc": "xslF345X06/ownership.xml",
+        "reportDate": "2026-12-14",
+        "items": ""
+      },
+      {
+        "form": "4",
+        "filed": "2026-12-16",
+        "accession": "0001193125-26-499945",
+        "primaryDoc": "xslF345X06/ownership.xml",
+        "reportDate": "2026-05-01",
+        "items": ""
+      }
+    ]
+  },
+  {
     "ticker": "META",
     "title": "Meta Platforms, Inc.",
     "cik": "0001326801",
     "filings": [
+      {
+        "form": "4",
+        "filed": "2026-12-16",
+        "accession": "0000950103-26-019375",
+        "primaryDoc": "xslF345X06/ownership.xml",
+        "reportDate": "2026-12-14",
+        "items": ""
+      },
       {
         "form": "144",
         "filed": "2026-12-14",
@@ -256,6 +304,14 @@
     "title": "Tesla, Inc.",
     "cik": "0001318605",
     "filings": [
+      {
+        "form": "4",
+        "filed": "2026-12-16",
+        "accession": "0001104659-26-137966",
+        "primaryDoc": "xslF345X06/tm2632077-1_4seq1.xml",
+        "reportDate": "2026-12-14",
+        "items": ""
+      },
       {
         "form": "4",
         "filed": "2026-12-15",

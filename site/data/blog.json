@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:00:11.621Z",
+  "generatedAt": "2026-12-16T11:00:17.922Z",
   "count": 7,
   "posts": [
     {
@@ -40,19 +40,14 @@
           "ret1m": 2.72,
           "ret3m": -2.1,
           "ret6m": 9.82,
-          "ret12m": 1.8,
-          "avgVol20": 15314790,
+          "ret12m": 0.3,
+          "avgVol20": 15315810,
           "commentary": "It is trading above all three of its main moving averages (20-day, 50-day, 200-day), which is the textbook trend structure momentum screens look for. Over the past month it is up 2.7% and over three months down 2.1%. It is 15.2% off its 52-week high of $777.59. Average volume over 20 sessions is about 15.3m shares.",
           "news": [],
           "filings": [
             {
               "form": "144",
               "filed": "2026-12-14",
-              "items": ""
-            },
-            {
-              "form": "4",
-              "filed": "2026-12-09",
               "items": ""
             }
           ],
@@ -82,8 +77,8 @@
           "ret1m": 4.7,
           "ret3m": 0.89,
           "ret6m": 32,
-          "ret12m": -4.02,
-          "avgVol20": 20239645,
+          "ret12m": -6.32,
+          "avgVol20": 20242680,
           "commentary": "It sits above its 20-day and 200-day averages but not the full set, so the trend is intact rather than established. Over the past month it is up 4.7% and over three months up 0.9%. It is 15.9% off its 52-week high of $209.05. Average volume over 20 sessions is about 20.2m shares.",
           "news": [],
           "filings": [],
@@ -112,8 +107,8 @@
           "ret1m": -6.62,
           "ret3m": 0.08,
           "ret6m": 11.17,
-          "ret12m": 21.36,
-          "avgVol20": 42395535,
+          "ret12m": 21.14,
+          "avgVol20": 42399315,
           "commentary": "It sits above its 200-day average but not the full set, so the trend is intact rather than established. Over the past month it is down 6.6% and over three months up 0.1%. It is 7.2% off its 52-week high of $358.54. Average volume over 20 sessions is about 42.4m shares.",
           "news": [],
           "filings": [
@@ -147,8 +142,8 @@
           "ret1m": 0.32,
           "ret3m": 2.54,
           "ret6m": -7.59,
-          "ret12m": 2.45,
-          "avgVol20": 32567685,
+          "ret12m": 2,
+          "avgVol20": 32571645,
           "commentary": "It sits above its 20-day and 50-day averages but not the full set, so the trend is intact rather than established. Over the past month it is up 0.3% and over three months up 2.5%. It is 27.7% off its 52-week high of $481.57. Average volume over 20 sessions is about 32.6m shares.",
           "news": [],
           "filings": [],
@@ -176,8 +171,8 @@
           "ret1m": -5.02,
           "ret3m": 2.98,
           "ret6m": 2.96,
-          "ret12m": 13.81,
-          "avgVol20": 43209665,
+          "ret12m": 13.8,
+          "avgVol20": 43214540,
           "commentary": "It sits above its 200-day average but not the full set, so the trend is intact rather than established. Over the past month it is down 5.0% and over three months up 3.0%. It is 10.8% off its 52-week high of $284.02. Average volume over 20 sessions is about 43.2m shares.",
           "news": [],
           "filings": [],
@@ -196,7 +191,7 @@
       "intro": "Of the 20 names this screen tracks, 3 closed higher and 17 lower. TSLA was the strongest at +3.84%, META the weakest at -4.10%. The five below are what the screen surfaced, ranked by momentum score - a mechanical composite of trend position, relative strength, volume confirmation and proximity to the 52-week high.",
       "method": "Scores are a 0-100 composite: 12 points above the 20-day average, 16 above the 50-day, 18 above the 200-day, 8 for the 20-day sitting above the 50-day and 8 for the 50-day above the 200-day, up to 10 for one-month relative strength, 8 for three-month, 6 for volume 1.5x its 20-day average, and 6 for trading within 3% of the 52-week high. Prices and averages are daily closes from Yahoo Finance.",
       "disclaimer": "This is a demonstration of how the screen scores momentum using public price data. It is not investment advice, not a recommendation to buy or sell any security, and takes no account of your circumstances. Past performance does not predict future returns.",
-      "generatedAt": "2026-12-15T11:00:11.292Z"
+      "generatedAt": "2026-12-16T11:00:17.602Z"
     },
     {
       "slug": "momentum-picks-2026-12-11",
