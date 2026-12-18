@@ -1,7 +1,200 @@
 {
-  "generatedAt": "2026-12-16T11:00:17.922Z",
-  "count": 7,
+  "generatedAt": "2026-12-17T11:00:14.787Z",
+  "count": 8,
   "posts": [
+    {
+      "slug": "momentum-picks-2026-12-16",
+      "date": "2026-12-16",
+      "title": "Momentum Picks: PLTR, META, MU, AVGO, AAPL",
+      "kicker": "Daily Screen",
+      "summary": "Five names the momentum screen surfaced for Wednesday, 16 December 2026: PLTR, META, MU, AVGO, AAPL. Ranked by trend structure, relative strength and volume.",
+      "symbols": [
+        "PLTR",
+        "META",
+        "MU",
+        "AVGO",
+        "AAPL"
+      ],
+      "sections": [
+        {
+          "rank": 1,
+          "symbol": "PLTR",
+          "name": "Palantir",
+          "exchange": "NasdaqGS",
+          "price": 182.96,
+          "previousClose": 177.96,
+          "changePct": 2.81,
+          "score": 64,
+          "signals": [
+            "above 20-day average",
+            "above 50-day average",
+            "above 200-day average",
+            "50-day above 200-day",
+            "up 16.9% over a month"
+          ],
+          "spark": "0.0,18.96 5.3,20.56 10.5,26.00 15.8,17.52 21.1,16.55 26.3,15.26 31.6,10.68 36.8,12.70 42.1,6.20 47.4,4.44 52.6,5.55 57.9,7.60 63.2,7.80 68.4,4.13 73.7,2.00 78.9,6.03 84.2,6.58 89.5,8.69 94.7,7.58 100.0,4.91",
+          "sma20": 172.53,
+          "sma50": 180.43,
+          "sma200": 157.39,
+          "high52": 209.05,
+          "low52": 107.27,
+          "ret1m": 16.86,
+          "ret3m": 2.99,
+          "ret6m": 42.41,
+          "ret12m": 3.2,
+          "avgVol20": 19996825,
+          "commentary": "It is trading above all three of its main moving averages (20-day, 50-day, 200-day), which is the textbook trend structure momentum screens look for. Over the past month it is up 16.9% and over three months up 3.0%. It is 12.5% off its 52-week high of $209.05. Average volume over 20 sessions is about 20.0m shares.",
+          "news": [],
+          "filings": [],
+          "stories": []
+        },
+        {
+          "rank": 2,
+          "symbol": "META",
+          "name": "Meta Platforms",
+          "exchange": "NasdaqGS",
+          "price": 677.91,
+          "previousClose": 657.72,
+          "changePct": 3.07,
+          "score": 60,
+          "signals": [
+            "above 20-day average",
+            "above 50-day average",
+            "above 200-day average",
+            "50-day above 200-day",
+            "up 9.5% over a month"
+          ],
+          "spark": "0.0,15.46 5.3,19.29 10.5,26.00 15.8,19.03 21.1,20.50 26.3,16.69 31.6,13.08 36.8,12.22 42.1,9.47 47.4,9.79 52.6,13.35 57.9,13.69 63.2,8.97 68.4,7.07 73.7,8.86 78.9,9.21 84.2,2.00 89.5,7.35 94.7,7.62 100.0,3.79",
+          "sma20": 633.72,
+          "sma50": 650.22,
+          "sma200": 627.62,
+          "high52": 777.59,
+          "low52": 525.72,
+          "ret1m": 9.54,
+          "ret3m": 1.83,
+          "ret6m": 17.44,
+          "ret12m": 4.37,
+          "avgVol20": 15348225,
+          "commentary": "It is trading above all three of its main moving averages (20-day, 50-day, 200-day), which is the textbook trend structure momentum screens look for. Over the past month it is up 9.5% and over three months up 1.8%. It is 12.8% off its 52-week high of $777.59. Average volume over 20 sessions is about 15.3m shares.",
+          "news": [],
+          "filings": [
+            {
+              "form": "4",
+              "filed": "2026-12-16",
+              "items": ""
+            },
+            {
+              "form": "144",
+              "filed": "2026-12-14",
+              "items": ""
+            }
+          ],
+          "stories": []
+        },
+        {
+          "rank": 3,
+          "symbol": "MU",
+          "name": "Micron Technology",
+          "exchange": "NasdaqGS",
+          "price": 801.79,
+          "previousClose": 743.26,
+          "changePct": 7.87,
+          "score": 58,
+          "signals": [
+            "above 20-day average",
+            "above 50-day average",
+            "above 200-day average",
+            "50-day above 200-day",
+            "up 12.5% over a month",
+            "34% below its 52-week high"
+          ],
+          "spark": "0.0,13.18 5.3,14.89 10.5,26.00 15.8,12.89 21.1,21.92 26.3,25.22 31.6,19.93 36.8,14.89 42.1,10.13 47.4,11.53 52.6,6.71 57.9,10.65 63.2,16.32 68.4,17.82 73.7,9.26 78.9,12.65 84.2,7.21 89.5,9.19 94.7,8.78 100.0,2.00",
+          "sma20": 701.96,
+          "sma50": 801,
+          "sma200": 798.08,
+          "high52": 1213.56,
+          "low52": 225.52,
+          "ret1m": 12.54,
+          "ret3m": -21.07,
+          "ret6m": -29.29,
+          "ret12m": 255.53,
+          "avgVol20": 39934130,
+          "commentary": "It is trading above all three of its main moving averages (20-day, 50-day, 200-day), which is the textbook trend structure momentum screens look for. Over the past month it is up 12.5% and over three months down 21.1%. It is 34% below its 52-week high of $1,213.56, which is why it scores lower despite other signals. Average volume over 20 sessions is about 39.9m shares.",
+          "news": [],
+          "filings": [],
+          "stories": [
+            {
+              "headline": "The Selloff Was Never About Demand: What Thursday Actually Priced In",
+              "id": "ai-capex-selloff-thursday-november-2026"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "symbol": "AVGO",
+          "name": "Broadcom",
+          "exchange": "NasdaqGS",
+          "price": 360.68,
+          "previousClose": 349.95,
+          "changePct": 3.07,
+          "score": 34,
+          "signals": [
+            "above 20-day average",
+            "above 50-day average",
+            "up 5.6% over a month"
+          ],
+          "spark": "0.0,4.66 5.3,7.63 10.5,24.58 15.8,20.91 21.1,25.91 26.3,26.00 31.6,21.39 36.8,16.60 42.1,9.55 47.4,10.15 52.6,8.66 57.9,19.45 63.2,22.24 68.4,21.51 73.7,19.78 78.9,17.25 84.2,5.96 89.5,7.04 94.7,6.30 100.0,2.00",
+          "sma20": 328.58,
+          "sma50": 333.91,
+          "sma200": 367.59,
+          "high52": 481.57,
+          "low52": 291.53,
+          "ret1m": 5.59,
+          "ret3m": 0.86,
+          "ret6m": -12.32,
+          "ret12m": 10.63,
+          "avgVol20": 33439990,
+          "commentary": "It sits above its 20-day and 50-day averages but not the full set, so the trend is intact rather than established. Over the past month it is up 5.6% and over three months up 0.9%. It is 25.1% off its 52-week high of $481.57. Average volume over 20 sessions is about 33.4m shares.",
+          "news": [],
+          "filings": [],
+          "stories": []
+        },
+        {
+          "rank": 5,
+          "symbol": "AAPL",
+          "name": "Apple Inc",
+          "exchange": "NasdaqGS",
+          "price": 326.57,
+          "previousClose": 327.68,
+          "changePct": -0.34,
+          "score": 34,
+          "signals": [
+            "above 200-day average",
+            "20-day above 50-day",
+            "50-day above 200-day"
+          ],
+          "spark": "0.0,6.57 5.3,9.00 10.5,14.00 15.8,9.10 21.1,5.36 26.3,4.22 31.6,2.00 36.8,5.41 42.1,7.52 47.4,7.70 52.6,10.78 57.9,11.51 63.2,8.82 68.4,5.37 73.7,6.71 78.9,14.84 84.2,16.93 89.5,21.42 94.7,25.17 100.0,26.00",
+          "sma20": 346.66,
+          "sma50": 345.7,
+          "sma200": 309.93,
+          "high52": 358.54,
+          "low52": 246.63,
+          "ret1m": -7.2,
+          "ret3m": -2.84,
+          "ret6m": 9.58,
+          "ret12m": 20.13,
+          "avgVol20": 42772930,
+          "commentary": "It sits above its 200-day average but not the full set, so the trend is intact rather than established. Over the past month it is down 7.2% and over three months down 2.8%. It is 8.9% off its 52-week high of $358.54. Average volume over 20 sessions is about 42.8m shares.",
+          "news": [],
+          "filings": [],
+          "stories": []
+        }
+      ],
+      "intro": "Of the 20 names this screen tracks, 14 closed higher and 5 lower. CRWV was the strongest at +14.35%, COIN the weakest at -4.13%. The five below are what the screen surfaced, ranked by momentum score - a mechanical composite of trend position, relative strength, volume confirmation and proximity to the 52-week high.",
+      "method": "Scores are a 0-100 composite: 12 points above the 20-day average, 16 above the 50-day, 18 above the 200-day, 8 for the 20-day sitting above the 50-day and 8 for the 50-day above the 200-day, up to 10 for one-month relative strength, 8 for three-month, 6 for volume 1.5x its 20-day average, and 6 for trading within 3% of the 52-week high. Prices and averages are daily closes from Yahoo Finance.",
+      "disclaimer": "This is a demonstration of how the screen scores momentum using public price data. It is not investment advice, not a recommendation to buy or sell any security, and takes no account of your circumstances. Past performance does not predict future returns.",
+      "generatedAt": "2026-12-17T11:00:14.450Z"
+    },
     {
       "slug": "momentum-picks-2026-12-14",
       "date": "2026-12-14",

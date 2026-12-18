@@ -19,45 +19,28 @@
         "primaryDoc": "xsl144X01/primary_doc.xml",
         "reportDate": "",
         "items": ""
-      },
+      }
+    ]
+  },
+  {
+    "ticker": "AAPL",
+    "title": "Apple Inc.",
+    "cik": "0000320193",
+    "filings": [
       {
         "form": "4",
-        "filed": "2026-12-11",
-        "accession": "0001243821-26-000011",
-        "primaryDoc": "xslF345X06/wk-form4_1797026742.xml",
-        "reportDate": "2026-12-09",
+        "filed": "2026-12-17",
+        "accession": "0001140361-26-048649",
+        "primaryDoc": "xslF345X06/form4.xml",
+        "reportDate": "2026-12-15",
         "items": ""
       },
       {
         "form": "4",
-        "filed": "2026-12-11",
-        "accession": "0001588670-26-000018",
-        "primaryDoc": "xslF345X06/wk-form4_1797026684.xml",
-        "reportDate": "2026-12-09",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-11",
-        "accession": "0002152188-26-000012",
-        "primaryDoc": "xslF345X06/wk-form4_1797026626.xml",
-        "reportDate": "2026-12-09",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-11",
-        "accession": "0001283854-26-000014",
-        "primaryDoc": "xslF345X06/wk-form4_1797026567.xml",
-        "reportDate": "2026-12-09",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-11",
-        "accession": "0001696841-26-000020",
-        "primaryDoc": "xslF345X06/wk-form4_1797026527.xml",
-        "reportDate": "2026-12-09",
+        "filed": "2026-12-17",
+        "accession": "0001140361-26-048647",
+        "primaryDoc": "xslF345X06/form4.xml",
+        "reportDate": "2026-12-15",
         "items": ""
       }
     ]
@@ -90,94 +73,6 @@
         "primaryDoc": "xslF345X06/form3.xml",
         "reportDate": "2026-12-08",
         "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-11",
-        "accession": "0000789019-26-000286",
-        "primaryDoc": "xslF345X06/form4.xml",
-        "reportDate": "2026-12-10",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-11",
-        "accession": "0000789019-26-000285",
-        "primaryDoc": "xslF345X06/form4.xml",
-        "reportDate": "2026-12-10",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-11",
-        "accession": "0000789019-26-000284",
-        "primaryDoc": "xslF345X06/form4.xml",
-        "reportDate": "2026-12-10",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-11",
-        "accession": "0000789019-26-000283",
-        "primaryDoc": "xslF345X06/form4.xml",
-        "reportDate": "2026-12-10",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-11",
-        "accession": "0000789019-26-000282",
-        "primaryDoc": "xslF345X06/form4.xml",
-        "reportDate": "2026-12-10",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-11",
-        "accession": "0000789019-26-000281",
-        "primaryDoc": "xslF345X06/form4.xml",
-        "reportDate": "2026-12-10",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-11",
-        "accession": "0000789019-26-000280",
-        "primaryDoc": "xslF345X06/form4.xml",
-        "reportDate": "2026-12-10",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-11",
-        "accession": "0000789019-26-000279",
-        "primaryDoc": "xslF345X06/form4.xml",
-        "reportDate": "2026-12-10",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-11",
-        "accession": "0000789019-26-000278",
-        "primaryDoc": "xslF345X06/form4.xml",
-        "reportDate": "2026-12-10",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-11",
-        "accession": "0000789019-26-000277",
-        "primaryDoc": "xslF345X06/form4.xml",
-        "reportDate": "2026-12-10",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-11",
-        "accession": "0000789019-26-000276",
-        "primaryDoc": "xslF345X06/form4.xml",
-        "reportDate": "2026-12-10",
-        "items": ""
       }
     ]
   },
@@ -186,6 +81,22 @@
     "title": "Alphabet Inc.",
     "cik": "0001652044",
     "filings": [
+      {
+        "form": "4",
+        "filed": "2026-12-17",
+        "accession": "0001193125-26-501737",
+        "primaryDoc": "xslF345X06/ownership.xml",
+        "reportDate": "2026-12-14",
+        "items": ""
+      },
+      {
+        "form": "4",
+        "filed": "2026-12-17",
+        "accession": "0001193125-26-501733",
+        "primaryDoc": "xslF345X06/ownership.xml",
+        "reportDate": "2026-12-14",
+        "items": ""
+      },
       {
         "form": "4",
         "filed": "2026-12-16",
@@ -350,6 +261,36 @@
         "primaryDoc": "d167159d8k.htm",
         "reportDate": "2026-12-15",
         "items": "8.01,9.01"
+      }
+    ]
+  },
+  {
+    "ticker": "BAC",
+    "title": "BANK OF AMERICA CORP /DE/",
+    "cik": "0000070858",
+    "filings": [
+      {
+        "form": "4",
+        "filed": "2026-12-17",
+        "accession": "0000070858-26-000627",
+        "primaryDoc": "xslF345X06/form4.xml",
+        "reportDate": "2026-12-15",
+        "items": ""
+      }
+    ]
+  },
+  {
+    "ticker": "XOM",
+    "title": "ExxonMobil Holdings Corp",
+    "cik": "0002115436",
+    "filings": [
+      {
+        "form": "4",
+        "filed": "2026-12-17",
+        "accession": "0002115436-26-000056",
+        "primaryDoc": "xslF345X06/form4.xml",
+        "reportDate": "2026-12-16",
+        "items": ""
       }
     ]
   }
