@@ -38,37 +38,6 @@
     ]
   },
   {
-    "ticker": "MSFT",
-    "title": "MICROSOFT CORP",
-    "cik": "0000789019",
-    "filings": [
-      {
-        "form": "4",
-        "filed": "2026-12-15",
-        "accession": "0000789019-26-000292",
-        "primaryDoc": "xslF345X06/form4.xml",
-        "reportDate": "2026-12-15",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-15",
-        "accession": "0000789019-26-000291",
-        "primaryDoc": "xslF345X06/form4.xml",
-        "reportDate": "2026-12-15",
-        "items": ""
-      },
-      {
-        "form": "3",
-        "filed": "2026-12-15",
-        "accession": "0000789019-26-000290",
-        "primaryDoc": "xslF345X06/form3.xml",
-        "reportDate": "2026-12-08",
-        "items": ""
-      }
-    ]
-  },
-  {
     "ticker": "GOOGL",
     "title": "Alphabet Inc.",
     "cik": "0001652044",
@@ -185,6 +154,14 @@
     "cik": "0001326801",
     "filings": [
       {
+        "form": "144",
+        "filed": "2026-12-21",
+        "accession": "0001921094-26-001352",
+        "primaryDoc": "xsl144X01/primary_doc.xml",
+        "reportDate": "",
+        "items": ""
+      },
+      {
         "form": "4",
         "filed": "2026-12-16",
         "accession": "0000950103-26-019375",
@@ -214,29 +191,6 @@
         "primaryDoc": "xslF345X06/tm2632077-1_4seq1.xml",
         "reportDate": "2026-12-14",
         "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-15",
-        "accession": "0001104659-26-137459",
-        "primaryDoc": "xslF345X06/tm2631875-1_4seq1.xml",
-        "reportDate": "2026-12-11",
-        "items": ""
-      }
-    ]
-  },
-  {
-    "ticker": "JPM",
-    "title": "JPMORGAN CHASE & CO",
-    "cik": "0000019617",
-    "filings": [
-      {
-        "form": "8-K",
-        "filed": "2026-12-15",
-        "accession": "0001193125-26-497514",
-        "primaryDoc": "d167159d8k.htm",
-        "reportDate": "2026-12-15",
-        "items": "8.01,9.01"
       }
     ]
   },
