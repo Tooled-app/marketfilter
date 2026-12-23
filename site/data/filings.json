@@ -1,24 +1,17 @@
 [
   {
-    "ticker": "NVDA",
-    "title": "NVIDIA CORP",
-    "cik": "0001045810",
-    "filings": [
-      {
-        "form": "4",
-        "filed": "2026-12-16",
-        "accession": "0001696841-26-000022",
-        "primaryDoc": "xslF345X06/wk-form4_1797458686.xml",
-        "reportDate": "2026-12-14",
-        "items": ""
-      }
-    ]
-  },
-  {
     "ticker": "AAPL",
     "title": "Apple Inc.",
     "cik": "0000320193",
     "filings": [
+      {
+        "form": "144",
+        "filed": "2026-12-22",
+        "accession": "0001950047-26-012600",
+        "primaryDoc": "xsl144X01/primary_doc.xml",
+        "reportDate": "",
+        "items": ""
+      },
       {
         "form": "4",
         "filed": "2026-12-17",
@@ -57,94 +50,6 @@
         "primaryDoc": "xslF345X06/ownership.xml",
         "reportDate": "2026-12-14",
         "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-16",
-        "accession": "0001193125-26-500203",
-        "primaryDoc": "xslF345X06/ownership.xml",
-        "reportDate": "2026-12-14",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-16",
-        "accession": "0001193125-26-500189",
-        "primaryDoc": "xslF345X06/ownership.xml",
-        "reportDate": "2026-12-14",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-16",
-        "accession": "0001193125-26-500186",
-        "primaryDoc": "xslF345X06/ownership.xml",
-        "reportDate": "2026-12-14",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-16",
-        "accession": "0001193125-26-500169",
-        "primaryDoc": "xslF345X06/ownership.xml",
-        "reportDate": "2026-12-14",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-16",
-        "accession": "0001193125-26-500129",
-        "primaryDoc": "xslF345X06/ownership.xml",
-        "reportDate": "2026-12-14",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-16",
-        "accession": "0001193125-26-500080",
-        "primaryDoc": "xslF345X06/ownership.xml",
-        "reportDate": "2026-12-14",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-16",
-        "accession": "0001193125-26-499990",
-        "primaryDoc": "xslF345X06/ownership.xml",
-        "reportDate": "2026-12-14",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-16",
-        "accession": "0001193125-26-499949",
-        "primaryDoc": "xslF345X06/ownership.xml",
-        "reportDate": "2026-12-14",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-16",
-        "accession": "0001193125-26-499948",
-        "primaryDoc": "xslF345X06/ownership.xml",
-        "reportDate": "2026-12-14",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-16",
-        "accession": "0001193125-26-499947",
-        "primaryDoc": "xslF345X06/ownership.xml",
-        "reportDate": "2026-12-14",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-16",
-        "accession": "0001193125-26-499945",
-        "primaryDoc": "xslF345X06/ownership.xml",
-        "reportDate": "2026-05-01",
-        "items": ""
       }
     ]
   },
@@ -160,14 +65,6 @@
         "primaryDoc": "xsl144X01/primary_doc.xml",
         "reportDate": "",
         "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-16",
-        "accession": "0000950103-26-019375",
-        "primaryDoc": "xslF345X06/ownership.xml",
-        "reportDate": "2026-12-14",
-        "items": ""
       }
     ]
   },
@@ -182,14 +79,6 @@
         "accession": "0001104659-26-139278",
         "primaryDoc": "xslF345X06/tm2632077-2_4seq1.xml",
         "reportDate": "2026-12-16",
-        "items": ""
-      },
-      {
-        "form": "4",
-        "filed": "2026-12-16",
-        "accession": "0001104659-26-137966",
-        "primaryDoc": "xslF345X06/tm2632077-1_4seq1.xml",
-        "reportDate": "2026-12-14",
         "items": ""
       }
     ]
